@@ -16,17 +16,17 @@
 - **Database**: MongoDB
 - **Mapping Service**: OpenStreetMap via Leaflet.js
 
-## Contributors
-* [Ashkrit Rai](https://github.com/Askme007)
-* [Navdeep Sheokand](https://github.com/NavdeepKakrod)
-* [Abhishek Kumar](https://github.com/Akabhi2311)
+## Author
+
+* **Mukul Yadav** - [@Mukulyadav13](https://github.com/Mukulyadav13)
 
 ## Installation
 
 1. **Clone the Repository**:
 
    ```bash
-   git clone https://github.com/Askme007/FindMeSpot.git
+   git clone https://github.com/Mukulyadav13/FindMeSpot.git
+   ```
 
 2. Navigate to the Project Directory:
 

@@ -6,8 +6,11 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "author": "Mukul Yadav (https://github.com/Mukulyadav13)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mukulyadav13/FindMeSpot.git"
+  },
   "license": "ISC",
   "description": "",
   "dependencies": {
