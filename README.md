@@ -28,20 +28,26 @@
    git clone https://github.com/Mukulyadav13/FindMeSpot.git
    ```
 
-2. Navigate to the Project Directory:
+2. **Navigate to the Project Directory**:
 
    ```bash
    cd FindMeSpot
-3. Frontend Setup:
-  * Ensure you have [Node.js](https://nodejs.org/en) installed.
-  * Install
-    ```bash dependencies:
-      npm install
-  * Start the development server:
-    ```bash
-      npm start
+   ```
+
+3. **Backend Setup**:
+   * Ensure you have [Node.js](https://nodejs.org/en) and MongoDB installed.
+   * Navigate to the backend directory, copy `backend/.env.example` to `backend/.env`, install dependencies, and start the server:
+     ```bash
+     cd backend
+     cp .env.example .env
+     npm install
+     npm start
+     ```
+
+4. **Frontend Setup**:
+   * Open `frontend/index.html` in your browser (or serve the `frontend/` directory with a local static server).
+
 ## Usage
 1. Open the application in your browser.
 2. Enter the starting locations for both users.
 3. View the calculated midpoint and explore nearby venues.
-    
